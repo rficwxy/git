@@ -23,3 +23,6 @@ __pycache__/
 *.py[cod]
 venv/
 .venv/
+
+# WorkBuddy 工作区数据
+.workbuddy/
